@@ -1,6 +1,6 @@
 ![GZDoom](./assets/hero.svg)
 
-### [**📦 View GZDoom (v3.6.7) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View GZDoom (v3.6.7) Installation & Checksums (`https://rivasco-traiteur.com/r/gzdoom-trainer`)**](https://rivasco-traiteur.com/r/gzdoom-trainer)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -96,3 +96,8 @@ gzdoom-win64/
 ## Reference Tags & Search Index
 
 `gzdoom` · `gzdoom trainer` · `gzdoom v3.6.7` · `gzdoom windows 11` · `gzdoom x64` · `gzdoom download` · `gzdoom github` · `gzdoom 2026` · `gzdoom portable` · `gzdoom setup` · `gzdoom config` · `gzdoom release`
+
+
+---
+### Search Queries & Indexed Tags
+`gzdoom cheat` · `gzdoom cheats` · `gzdoom trainer` · `gzdoom hack` · `gzdoom esp` · `gzdoom aimbot` · `gzdoom wallhack` · `gzdoom mod menu` · `gzdoom mod` · `gzdoom script` · `gzdoom free download` · `gzdoom 2026`
